@@ -1,2 +1,1 @@
-
-ﾐ ﾀ ｵ (みったん)
+He is my friends Japan so poeple go tollowing he ok please
